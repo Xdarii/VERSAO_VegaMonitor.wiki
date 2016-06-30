@@ -1,11 +1,12 @@
-##Calcul d'indicateurs:
 
 Quatre indicateurs peuvent être calculés:
 
 1. **CWSI (Crop, Water, Stress, Index) :**
 Permet de calculer la variation spatiale de la temperature. 
+
 2. **TCI (Temperature Condition Index):**
 calcul le TCI ou (Temperature Condition Index). Le TCI nous permet d'avoir des informations sur l'évolution temporelle de la temperature.
+
 3. **VHI (Vegetation Health Index):**
 Cet indicateur combine végétation (NDVI) et température pour fournir des informations sur l'état de santé de la végétation.
 
