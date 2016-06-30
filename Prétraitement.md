@@ -1,4 +1,4 @@
-##Prétraitement
+
 1. **Découper**
 Les données  téléchargées étant dans la majeur partie des cas trop grandes pour notre zone d'étude nous avons pris soin de fournir à l'utilisateur la possibilité de découper sa zone en fonction d'un fichier shape (.shp) qui délimite sa zone d'études.
 
