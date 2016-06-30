@@ -3,39 +3,10 @@
 # Plugin Qgis VERSAO_P2I: 
 Ce plugin a été dévélloppé dans le cadre du projet VERSAO (Vers une Estimation spatialisées des Rendements par télédétection pour la Sécurité alimentaire en Afrique de l’Ouest).
 Il permet de prétraiter les données, d'extraire les métriques phénologiques et de calculer differents indicateurs décrivant l'évolution de la végétation et des condidtions climatiques.
-##Prétraitement
-1. **Découper**
-Les données  téléchargées étant dans la majeur partie des cas trop grandes pour notre zone d'étude nous avons pris soin de fournir à l'utilisateur la possibilité de découper sa zone en fonction d'un fichier shape (.shp) qui délimite sa zone d'études.
 
-2.  **Interpolation**
-Permet de Récaler des données à un pas de temps régulier. En choisissant la fonction défaut, les images seront ramenée à un intervalle de temps correspondant à la fréquence jour spécifiée (16 par exemple). En choisissant autres l'intervalle de temps sera égale à la valeur qui sera choisie avec cette option. 
-
-3. **Lissage**
-Lissage comme son nom l'indique, cette option permet de lisser les données par le filtre qui sera choisi dans la partie lissage image en sortie. Deux types de filtres ont été implémenté le filtre de Whittaker et Savitzky Golay. 
-
-
-##Métrique Phénologique 
-L’extraction des métrique phénologique fournit entre autre la détermination du start of season (SOS), end of season (EOS), le lenght of season (LOS), les cumuls du NDVI avant et après la date de floraison et les anomalies associées pour chaque pixel de l’image pour toute l’année.
-4 methodes d'estimation de métrique phénologique ont été implementé, pour chaque méthode le seuil par défaut correspond généralement aux seuils utilisés dans l'article d'origine de la méthode.
-* white: SOS =0.5 et EOS=0.5  
-* TRS: SOS=0.3 et EOS=0.6
-* Vito: SOS =0.3 et EOS=0.6
-* seuil variable *(13)*
-
-##Calcul d'indicateurs:
-
-Quatre indicateurs ont été calculés qui sont:
-
-1. **CWSI (Crop, Water, Stress, Index) :**
-Permet de calculer la variation spatiale de la temperature. 
-2. **TCI (Temperature Condition Index):**
-calcul le TCI ou (Temperature Condition Index). Le TCI nous permet d'avoir des informations sur l'évolution temporelle de la temperature.
-3. **VHI (Vegetation Health Index):**
-Cet indicateur combine végétation (NDVI) et température pour fournir des informations sur l'état de santé de la végétation.
-
-4. **TVDI (Temperature-Vegetation, Dryness, Index):**
-Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations rélatives l'humidité du sol.
-
+[Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
+[Calcul d'indicateurs](https://github.com/Xdarii/VERSAO_P2I/wiki/Calcul-d'indicateurs)
+[Métriques Phénologiques](https://github.com/Xdarii/VERSAO_P2I/wiki/M%C3%A9triques-Ph%C3%A9nologiques)
 [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_P2I/index.html)
 
 
