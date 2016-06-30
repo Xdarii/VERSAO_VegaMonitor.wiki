@@ -13,6 +13,6 @@ Cet indicateur combine végétation (NDVI) et température pour fournir des info
 4. **TVDI (Temperature-Vegetation, Dryness, Index):**
 Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations rélatives l'humidité du sol.
 
-[Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
-[Métriques Phénologiques](https://github.com/Xdarii/VERSAO_P2I/wiki/M%C3%A9triques-Ph%C3%A9nologiques)
-[Lien de la documentation du code source](https://xdarii.github.io/VERSAO_P2I/index.html)
+* [Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
+* [Métriques Phénologiques](https://github.com/Xdarii/VERSAO_P2I/wiki/M%C3%A9triques-Ph%C3%A9nologiques)
+* [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_P2I/index.html)
