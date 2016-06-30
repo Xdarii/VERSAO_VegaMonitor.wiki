@@ -7,6 +7,6 @@ L’extraction des métrique phénologique fournit entre autre la détermination
 * seuil variable *(13)*
 
 
- # [Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
-#  [Calcul d'indicateurs](https://github.com/Xdarii/VERSAO_P2I/wiki/Calcul-d'indicateurs)
-#  [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_P2I/index.html)
+## [Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
+## [Calcul d'indicateurs](https://github.com/Xdarii/VERSAO_P2I/wiki/Calcul-d'indicateurs)
+## [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_P2I/index.html)
