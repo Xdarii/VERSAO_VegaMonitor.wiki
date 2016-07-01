@@ -11,7 +11,7 @@ calcul le TCI ou (Temperature Condition Index). Le TCI nous permet d'avoir des i
 Cet indicateur combine végétation (NDVI) et température pour fournir des informations sur l'état de santé de la végétation.
 
 4. **TVDI (Temperature-Vegetation, Dryness, Index):**
-Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations rélatives l'humidité du sol.
+Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations rélatives à l'humidité du sol.
 
 ##  [Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
 ##  [Métriques Phénologiques](https://github.com/Xdarii/VERSAO_P2I/wiki/M%C3%A9triques-Ph%C3%A9nologiques)
