@@ -1,13 +1,13 @@
 ![Logo](https://github.com/Xdarii/QGIS_Traitement_and_Pheno/blob/master/icon.png "Prétraitement et Param Pheno QGIS")
 
-# Plugin Qgis VERSAO_P2I: 
+# Plugin Qgis VERSAO_VegaMonitor: 
 Ce plugin a été dévélloppé dans le cadre du projet VERSAO (Vers une Estimation spatialisées des Rendements par télédétection pour la Sécurité alimentaire en Afrique de l’Ouest).
 Il permet de prétraiter les données, d'extraire les métriques phénologiques et de calculer differents indicateurs décrivant l'évolution de la végétation et des condidtions climatiques.
 
-##  [Prétraitment](https://github.com/Xdarii/VERSAO_P2I/wiki/Pr%C3%A9traitement)
-##  [Calcul d'indicateurs](https://github.com/Xdarii/VERSAO_P2I/wiki/Calcul-d'indicateurs)
-##  [Métriques Phénologiques](https://github.com/Xdarii/VERSAO_P2I/wiki/M%C3%A9triques-Ph%C3%A9nologiques)
-##  [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_P2I/index.html)
+##  [Prétraitment](https://github.com/Xdarii/VERSAO_VegaMonitor/wiki/Pr%C3%A9traitement)
+##  [Calcul d'indicateurs](https://github.com/Xdarii/VERSAO_VegaMonitor/wiki/Calcul-d'indicateurs)
+##  [Métriques Phénologiques](https://github.com/Xdarii/VERSAO_VegaMonitor/wiki/M%C3%A9triques-Ph%C3%A9nologiques)
+##  [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_VegaMonitor/index.html)
 
 
 #Références
