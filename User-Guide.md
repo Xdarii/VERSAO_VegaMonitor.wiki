@@ -1,3 +1,11 @@
+![Logo](https://github.com/Xdarii/QGIS_Traitement_and_Pheno/blob/master/icon.png "Prétraitement et Param Pheno QGIS")
+
+# Plugin Qgis VERSAO_VegaMonitor: 
+Ce plugin a été dévélloppé dans le cadre du projet VERSAO (Vers une Estimation spatialisées des Rendements par télédétection pour la Sécurité alimentaire en Afrique de l’Ouest).
+Il permet de prétraiter les données, d'extraire les métriques phénologiques et de calculer differents indicateurs décrivant l'évolution de la végétation et des condidtions climatiques.
+
+##  [Lien de la documentation du code source](https://xdarii.github.io/VERSAO_VegaMonitor/index.html)
+
 #I. Installation 
 
 Pour pouvoir profiter pleinement de ce plugin, vous devez disposer de **_scipy_** (scipy.signal.savgol_filter,scipy.stats,scipy.interpolate …).
@@ -142,11 +150,15 @@ Comme pour l’interface de prétraitement, l’interface de calcul de métrique
 
 ## 1. Entrée/ sortie 
 
-**Entrée : **répertoire contenant les images du NDVI. Pour les conditions et contraintes voir le chapitre III.
 
-**Sortie :**répertoire dans lequel  les données en sortie seront enregistrées
+ 
+**Entrée :** répertoire contenant les images du NDVI. Pour les conditions et contraintes voir le chapitre III.
+
+**Sortie :** répertoire dans lequel  les données en sortie seront enregistrées
 
 ## 2.Informations sur les données en entrée/sortie
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pheno1.png)
 
 Voir le chapitre IV.
 
