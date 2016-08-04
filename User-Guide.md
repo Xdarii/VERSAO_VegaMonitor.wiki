@@ -1,6 +1,6 @@
 # Installation 
 
-Pour pouvoir profiter pleinement de ce plugin, vous devez disposer de scipy(scipy.signal.savgol_filter,scipy.stats,scipy.interpolate …).
+Pour pouvoir profiter pleinement de ce plugin, vous devez disposer de **_scipy_** (scipy.signal.savgol_filter,scipy.stats,scipy.interpolate …).
 Par exemple au moment de l'installation ou mise à jour de QGIS, deux solutions sont envisageables pour installer les librairies Python:
 
 1. en ligne de commande en utilisant le Shell OSGeoW
@@ -14,7 +14,7 @@ http://www.portailsig.org/content/python-pour-les-sigistes-comment-installer-un-
 
 https://trac.osgeo.org/osgeo4w/
 
-##Contraintes
+#Contraintes
 **Extension des fichiers images :** Actuellement seul le formatGeoTIFF est supporté en entrée(.tif ).
 Les données doivent être ordonnées dans le répertoire en entrée, c’est à dire être nommées pour respecter un ordre ascendant :
 
@@ -42,8 +42,8 @@ dans le nom du répertoire ou dans le lien du répertoire il ne doit pas y avoir
 # Interface 
 
 Le plugin dispose de trois interfaces différentes :
-	Une interface de prétraitement
-------------------
+**Une interface de prétraitement**
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/Code/User-Guide/image/pretraitement.png)
  
 
 ## Prétraitement (Pre-processing)
