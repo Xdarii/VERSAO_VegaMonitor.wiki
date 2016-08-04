@@ -42,8 +42,9 @@ dans le nom du répertoire ou dans le lien du répertoire il ne doit pas y avoir
 # Interface 
 
 Le plugin dispose de trois interfaces différentes :
+
 **Une interface de prétraitement**
-![](https://github.com/Xdarii/VERSAO_VegaMonitor/Code/User-Guide/image/pretraitement.png)
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/tree/master/image/pretraitement.PNG)
  
 
 ## Prétraitement (Pre-processing)
