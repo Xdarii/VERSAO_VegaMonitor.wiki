@@ -1,4 +1,4 @@
-# Installation 
+#I. Installation 
 
 Pour pouvoir profiter pleinement de ce plugin, vous devez disposer de **_scipy_** (scipy.signal.savgol_filter,scipy.stats,scipy.interpolate …).
 Par exemple au moment de l'installation ou mise à jour de QGIS, deux solutions sont envisageables pour installer les librairies Python:
@@ -14,7 +14,7 @@ http://www.portailsig.org/content/python-pour-les-sigistes-comment-installer-un-
 
 https://trac.osgeo.org/osgeo4w/
 
-#Contraintes
+#II. Contraintes
 **Extension des fichiers images :** Actuellement seul le formatGeoTIFF est supporté en entrée(.tif ).
 Les données doivent être ordonnées dans le répertoire en entrée, c’est à dire être nommées pour respecter un ordre ascendant :
 
@@ -39,19 +39,28 @@ Indique que votre répertoire contient un seul fichier image avec un nombre de b
 **Attention :**
 dans le nom du répertoire ou dans le lien du répertoire il ne doit pas y avoir d’accent.
 
-# Interface 
+#III. Interface 
 
 Le plugin dispose de trois interfaces différentes :
 
-**Une interface de prétraitement**
-![](https://github.com/Xdarii/VERSAO_VegaMonitor/tree/master/image/pretraitement.PNG)
- 
+**1. Une interface de prétraitement**
 
-## Prétraitement (Pre-processing)
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pretraitement.PNG)
+ 
+**2. Une interface qui permet de détecter les métriques phénologiques (Phenology detection)**
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pheno.PNG)
+
+**3.	Une interface pour extraire des indicateurs relatives au climat ( vegetative drought indices)**
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices.PNG)
+
+#IV. Prétraitement (Pre-processing)
 
  L’interface de prétraitement comporte trois parties qui sont : une partie entrée/Sortie, une partie relative  aux informations liées aux données en entrée/sortie et une dernière partie qui correspond au choix des méthodes de prétraitements à appliquer. (découpage, interpolation et lissage).
-Entrée/ sortie 
 
+##1. Entrée/ sortie 
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pretraitement_3.png)
  
 **Input 1 :**
  répertoire principal, il est obligatoire pour tous les types de traitement. 
@@ -62,8 +71,11 @@ Correspond au répertoire dans lequel se trouve le Day Of Year (DOY). Le DOY est
 **Output :**
 répertoire dans lequel les données doivent être enregistrées.
 
-## Informations sur les données en entrée/sortie
+##2. Informations sur les données en entrée/sortie
+
 Cette partie est subdivisée en 2. La première concerne les données en entrée et la seconde les données en sortie.
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pretraitement_1.png)
 
 **Entrée :** l’utilisateur doit préciser :
 
@@ -95,9 +107,12 @@ La résolution temporelle (Temporal resolution) est utilisée lors de la phase d
 
 * Le type d’images en sortie. En sortie on a la possibilité d’avoir une image pour chaque année ou une image pluriannuelle.
 
-**Type de traitement**
+##3. Type de traitement
 
 Dans la troisième et dernière partie on dispose de trois sous parties.
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pretraitement_2.png)
+
 Une première qui permettra de faire un prétraitement, avant  de réaliser le type de traitement souhaité.
 
 Données de température, cette option est mise à oui si on utilise des données de température. 
@@ -121,7 +136,7 @@ Comme son nom l'indique, cette option permet de lisser les données par le filtr
 
 La troisième et dernière partie, correspond tout simplement aux paramètres des filtres. A modifier en fonction de vos données. Par défaut, vous avez des valeurs conseillées dans la littérature pour filtrer le NDVI. 
 
-# Métrique phénologique (Phenologydetection)
+#V Métrique phénologique (Phenologydetection)
 	
 Comme pour l’interface de prétraitement, l’interface de calcul de métrique phénologique (phenologydetection) se subdivise en trois parties. Une première partie qui correspond aux données en entrée/sortie, une deuxième qui correspond aux informations sur les données en entrée/sortie et une dernière qui correspond à la méthode de détection.
 
@@ -133,13 +148,11 @@ Comme pour l’interface de prétraitement, l’interface de calcul de métrique
 
 ## 2.Informations sur les données en entrée/sortie
 
-Voir le chapitre III.
-
-
-
-
+Voir le chapitre IV.
 
 ## 3.Méthode de détection
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pheno2.PNG)
 
 L’extraction des métriques phénologique fournit entre autre lestart of season(SOS), end of season (EOS), le Top of season (TOS), les cumuls du NDVI avant et après la date de floraison (correspondant environ au TOS)et les anomalies associées pour chaque pixel de l’image pour toute l’année. Quatre (4) méthodes d'estimation de métriques phénologiques par seuillage ont été implémentées en s’appuyant sur la littérature (2 avec un seuil absolue, 1 avec un seuil relatif et 1 avec un seuil dynamique). Pour chaque méthode on a des seuils par défaut qui correspondent généralement aux seuils utilisés dans l'article d'origine de la méthode. Les seuils par défaut peuvent être changés par l’utilisateur en choisissant l’option seuils personnalisés.
 Les valeurs par défaut : 
@@ -163,4 +176,55 @@ _SOS, EOS, LOS, Cumul du NDVI sur toute la saison,cumul du NDVI du début de sai
 * 4 images de métriques (SOS,EOS,TOS,LOS) avec un nombre de bande égale à la durée de la série
 
 * 7 images d’anomalies. Qui correspondent aux anomalies des 4 images de métriques et les 3 images de cumul.
+
+#VI. Calcul d’indicateurs (Vegetative drought indices)
+
+Comme pour les deux interfaces précédentes on dispose de trois grandes parties : données entrée/sortie, une deuxième qui correspond à l’information sur les données en entrée/sortie et une dernière qui correspond aux options et aux différents types d’indicateurs que l'on pourra calculer.
+
+## 1. Entrée/ sortie
+  
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices1.png)
+
+Les contraintes sur les données sont les mêmes qu’au niveau du chapitre II.
+
+**Entrée :**
+
+Les données en entrée varient en fonction de l’indicateur et des options choisies dans la partie 3.
+Température : lien du répertoire contenant les données de température
+**NDVI :** lien du répertoire contenant les données de NDVI
+
+**SOS :** un fichier .tif contenant les débuts de saison de toute la série. Il est obtenu à partir de l’interface métrique phénologique. 
+
+**EOS :** un fichier .tif contenant les fins de saison de toute la série. Il est obtenu à partir de l’interface métrique phénologique. 
+
+**TOS :** un fichier .tif contenant les maxi de saison de toute la série. Il est obtenu à partir de l’interface métrique phénologique. 
+
+**Sorite :**
+
+**Output :** répertoire dans lequel les données en sortie seront enregistrées.
+
+## 2. Informations sur les données en entrée/sortie
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices2.png)
+
+L’interface est la même que celle du chapitre V. Voir le chapitre IV pour plus de détails.
+
+
+## 3. Choix des Indicateurs et options
+
+![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices3.png)
+
+Quatre indicateurs peuvent être calculés:
+* CWSI (Crop, Water, Stress, Index) : Permet de calculer la variation spatiale de la température.
+
+* TCI (Temperature Condition Index): calcul le TCI ou (Temperature Condition Index). Le TCI nous permet d'avoir des informations sur l'évolution temporelle de la température. 
+
+* VHI (Vegetation Health Index): Cet indicateur combine végétation (NDVI) et température pour fournir des informations sur l'état de santé de la végétation.
+
+* TVDI (Temperature-Vegetation, Dryness, Index): Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations relatives à l'humidité du sol.
+
+En choisissant l’option avec cumul (Integration over growing season) : en plus de calculer les indicateurs on obtient un cumul des indicateurs sur la phase végétative, productive et sur l’ensemble de la saison, comme ce qui a été fait pour le NDVI au chapitre V. 
+
+L’agrégation des données (spatial agrégation) permet de ramener les données du NDVI et aussi les métriques phénologiques (SOS, EOS, TOS)  à la même résolution spatiale que les données de température si ce n’est pas déjà fait. Cette option n’a de sens que si les données de température ont une résolution plus faible que celle des données de température. Dans le cas contraire il faudra passer par la phase de prétraitement au chapitre V.
+
 
