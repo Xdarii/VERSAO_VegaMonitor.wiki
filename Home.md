@@ -14,6 +14,8 @@ Par exemple au moment de l'installation ou mise à jour de QGIS, deux solutions 
 1. en ligne de commande en utilisant le Shell OSGeoW
 2. en activant les librairies manquantes en lançant l'interface OSGeoWSetUp avec l'option "Advance Install".
 
+**lien utiles:**
+
 http://qgis.org/fr/site/forusers/download.html
 
 https://pypi.python.org/pypi/pip
@@ -166,16 +168,13 @@ Voir le chapitre IV.
 
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pheno2.PNG)
 
-L’extraction des métriques phénologique fournit entre autre lestart of season(SOS), end of season (EOS), le Top of season (TOS), les cumuls du NDVI avant et après la date de floraison (correspondant environ au TOS)et les anomalies associées pour chaque pixel de l’image pour toute l’année. Quatre (4) méthodes d'estimation de métriques phénologiques par seuillage ont été implémentées en s’appuyant sur la littérature (2 avec un seuil absolue, 1 avec un seuil relatif et 1 avec un seuil dynamique). Pour chaque méthode on a des seuils par défaut qui correspondent généralement aux seuils utilisés dans l'article d'origine de la méthode. Les seuils par défaut peuvent être changés par l’utilisateur en choisissant l’option seuils personnalisés.
+L’extraction des métriques phénologique fournit entre autre le start of season (SOS), end of season (EOS), le Top of season (TOS), les cumuls du NDVI avant et après la date de floraison (correspondant environ au TOS) et les anomalies associées pour chaque pixel de l’image pour toute l’année. Trois méthodes d'estimation de métriques phénologiques ont été implémentées en s’appuyant sur la littérature (1 avec un seuil absolue, 1 avec un seuil relatif et 1 utilisant la dérivée seconde (automatic)). Pour les deux méthodes de seuillage on a des seuils par défaut. Ces seuils peuvent être changés par l’utilisateur en choisissant l’option seuils personnalisés. La méthode avec seuil absolue étant moins généralisable Il doit être modifié en fonction de la zone. Les seuils par défaut fixés pour la méthode à seuil relatif correspondent à ceux utilisés par la FAO pour la détection de métriques phénologiques.  
+
 Les valeurs par défaut : 
 
-NDVI ratio Threshold: SOS =0.5 et EOS=0.5. Pour détecter le début des périodes de forte croissance et décroissance de la végétation.
+NDVI absolute Threshold:  SOS =0.45 et EOS=0.6. Ces seuils sont appliqués directement sur le NDVI. 
 
-NDVI Threshold 1: SOS=0.45 et EOS=0.6. Cesseuilssont appliqués directement sur le NDVI. Les métriques détectées dépendent de la zone.
-
-NDVI Threshold 2: SOS =0.25 et EOS=0.75. Ces seuils permettent d’obtenir les dates de démarrage et de fin de la saison. Ce seuil est conseillé car il est actuellement utilisé par la FAO pour les mêmes raisons.
-
-Dynamic Threshold method: division par 5. Ce seuil est plus adapté pour des zones avec de la neige.
+NDVI relative hreshold∶ SOS=0.25 et EOS=0.75. Ce seuil est appliqué à l’amplitude du NDVI dans la phase de croissance et décroissance.
 
 Peu importe la méthode choisie en sortie on obtient:
 
