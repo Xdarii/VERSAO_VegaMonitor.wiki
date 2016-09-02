@@ -24,7 +24,7 @@ http://www.portailsig.org/content/python-pour-les-sigistes-comment-installer-un-
 https://trac.osgeo.org/osgeo4w/
 
 #II. Contraintes
-**Extension des fichiers images :** Actuellement seul le formatGeoTIFF est supporté en entrée(_.tif_ ).
+**Extension des fichiers images :** Actuellement seul le formatGeoTIFF est supporté en entrée (_.tif_ ).
 Les données doivent être ordonnées dans le répertoire en entrée, c’est à dire être nommées pour respecter un ordre ascendant :
 
 Ex :  image_2000, image_2001, image_2002, … ou im1, im2,im3, .. 
@@ -37,16 +37,16 @@ toutes les données du répertoire doivent avoir le même nombre de bandes et un
 Le plugin supporte différentes formes de structuration des données :
 
 * **Mono bande  (Monoband):**
-Indique que votre répertoire contient des images qui sont mono-bande(1 image = 1 date) et que le nombre d’images totale est égale à la durée totale  de la série multipliée par le nombre d’images par an(ex. dans le cas de deux années de données avec 23 images/an, le dossier doit contenir 46 images)..
+Indique que votre répertoire contient des images qui sont mono-bandes (1 image = 1 date) et que le nombre d’images total est égal à la durée totale de la série multipliée par le nombre d’images par an (ex. dans le cas de deux années de données avec 23 images/an, le dossier doit contenir 46 images).
 
-* **Une image par an( Yearly Image) :**
-Le nombre d’images contenu dans le répertoire correspond au nombre d’années de la série avec un nombre de bandes égale aux nombre d’images par an (ex. dans le cas de deux années de données avec 23 images/an, le dossier doit contenir deux images comportant 23 bandes).
+* **Une image par an (Yearly Image) :**
+Le nombre d’images contenu dans le répertoire correspond au nombre d’années de la série avec un nombre de bandes égal aux nombre d’images par an (ex. dans le cas de deux années de données avec 23 images/an, le dossier doit contenir deux images comportant 23 bandes).
 
 * **Pluri-annuelle (Pluri-annual) :**
-Indique que votre répertoire contient un seul fichier image avec un nombre de bandes égale à la durée de la série multipliée par le nombre de bandes par an (ex. dans le cas de deux années de données avec 23 images/an, le dossier doit contenir 1 image comportant 46 bandes.
+Indique que votre répertoire contient un seul fichier image avec un nombre de bandes égal à la durée de la série multipliée par le nombre de bandes par an (ex. dans le cas de deux années de données avec 23 images/an, le dossier doit contenir 1 image comportant 46 bandes.
 
 **Attention :**
-dans le nom du répertoire ou dans le lien du répertoire il ne doit pas y avoir d’accent.
+Dans le nom du répertoire ou dans le lien du répertoire il ne doit pas y avoir d’accent.
 
 #III. Interface 
 
@@ -60,13 +60,13 @@ Le plugin dispose de trois interfaces différentes :
 
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pheno.PNG)
 
-**3.	UUne interface pour extraire des indicateurs relatifs aux conditions de développement et à la santé de la végétation( vegetative drought indices).**
+**3. Une interface pour extraire des indicateurs relatifs aux conditions de développement et à la santé de la végétation ( vegetative drought indices).**
 
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices.PNG)
 
 #IV. Prétraitement (Pre-processing)
 
- L’interface de prétraitement comporte trois parties qui sont : une partie entrée/Sortie, une partie relative  aux informations liées aux données en Entrée/Sortie et une dernière partie qui correspond au choix des méthodes de prétraitements à appliquer. (découpage, interpolation et lissage).
+ L’interface de prétraitement comporte trois parties qui sont : une partie entrée/Sortie, une partie relative  aux informations liées aux données en entrée/sortie et une dernière partie qui correspond au choix des méthodes de prétraitements à appliquer (découpage, interpolation et lissage).
 
 ##1. Entrée/ sortie 
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pretraitement_3.png)
@@ -107,11 +107,11 @@ La résolution temporelle (Temporal resolution) est utilisée lors de la phase d
 * la durée du traitement ce qui permet de faire le traitement sur des durées plus courtes (2002-2005 pour une série 2000-2015),
 * Le préfixe du nom en sortie pour identifier rapidement les données dans le répertoire de sortie après le traitement. 
 
-* Un paramètre de lissage (smoothing method)  qui doit être laissé par défaut « aucun » si on ne veut pas lisser les données en sortie après le traitement qui sera choisi.Dans le cas contraire on peut choisir le filtre de Savitzky Golay ou Whittaker. 
+* Un paramètre de lissage (smoothing method)  qui doit être laissé par défaut « aucun » si on ne veut pas lisser les données en sortie après le traitement qui sera choisi. Dans le cas contraire on peut choisir le filtre de Savitzky Golay ou Whittaker. 
 
-* Une valeur de ré-échantillonnage temporel (Temporal resampling), si vous disposez par exemple de données de température (MOD11A2) disponibles tous les 8 jours et végétation (MOD13Q1) disponibles tous les 16 jours. Cette option vous permettra de ramener les données de température à une résolution temporelle de 16 jours en effectuant la moyenne deux à deux si vous mettez sa valeur à « 2 ».« 1 » est la valeur par défaut et signifie qu'il n'y aura pas de ré-échantillonnage.
+* Une valeur de ré-échantillonnage temporel (Temporal resampling), si vous disposez par exemple de données de température (MOD11A2) disponibles tous les 8 jours et végétation (MOD13Q1) disponibles tous les 16 jours. Cette option vous permettra de ramener les données de température à une résolution temporelle de 16 jours en effectuant la moyenne deux à deux si vous mettez sa valeur à « 2 ». « 1 » est la valeur par défaut et signifie qu'il n'y aura pas de ré-échantillonnage.
 
-* Une valeur pour la réduction de la résolution spatiale (spatial aggregation factor). Elle permet de réduire la résolution spatiale à un facteur correspondant à la valeur spécifiée. Utiliser généralement pour ramener une image A à la même résolution spatiale qu’une image B, par défaut sa valeur est égale « 1 » donc pas de réduction de résolution. 
+* Une valeur pour la réduction de la résolution spatiale (spatial aggregation factor). Elle permet de réduire la résolution spatiale à un facteur correspondant à la valeur spécifiée. Utiliser généralement pour ramener une image _A_ à la même résolution spatiale qu’une image _B_, par défaut sa valeur est égale « 1 » donc pas de réduction de résolution. 
 * Ex : Si on veut ramener la résolution spatiale du MOD13Q1 (250m) à la résolution spatiale du MOD11A2 (1Km) on met sa valeur à 4.
 
 * Le type d’images en sortie. En sortie on a la possibilité d’avoir une image pour chaque année ou une image pluriannuelle.
@@ -122,19 +122,19 @@ Dans la troisième et dernière partie on dispose de trois sous parties.
 
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pretraitement_2.png)
 
-Une première qui souhaitépermet de gérer les données de température ainsi que les éventuels facteurs d’échelle des données.
+Une première qui permet de gérer les données de température ainsi que les éventuels facteurs d’échelle des données.
 
 Données de température, cette option est mise à oui si on utilise des données de température. 
-On précise l’unité en choisissant degré Celsius (°C) ou  degré Kelvin (°K). Si les données sont°K,  elles seront converties en degré Celsius(°C). 
+On précise l’unité en choisissant degré celsius (°C) ou  degré kelvin (°K). Si les données sont en °K,  elles seront converties en degré celsius (°C). 
 
-En plus de l’unité des données on peut préciser la température minimale et maximale généralement rencontrée sur la zone d’étude. Ceci a pour avantage de réduire le bruit en remplaçant toute valeur inférieure respectivement supérieure à la valeur minimale (maximale) par la valeur minimale (supérieure) indiquée.
+En plus de l’unité des données on peut préciser la température minimale et maximale généralement rencontrée sur la zone d’étude. Ceci a pour avantage de réduire le bruit en remplaçant toute valeur inférieure (supérieure) à la valeur minimale (maximale) par la valeur minimale (supérieure) indiquée.
 
 **Facteur d’échelle :** 
  si les données comportent un facteur d’échelle, il serait intéressant de les ramener à leurs  valeurs initiales en remplaçant la valeur par défaut « 1 » (sans facteur d’échelle) par le facteur en question. Par exemple, pour les données de NDVI du MOD13Q1 de MODIS on a besoin d’un facteur d’échelle égal à 0.0001 pour les ramener à leurs valeurs initiales.
 
  La deuxième sous partie, concerne le traitement à réaliser, elle offre la possibilité de choisir son type de traitement. 
 
-**Découpage :** cette option permet de découper les images qui se trouvent dans le répertoire 1 par le shapefile (mask)  qui délimite la zone d’étude.
+**Découpage :** cette option permet de découper les images qui se trouvent dans le répertoire d'entrée (input 1) par le shapefile (mask)  qui délimite la zone d’étude.
 
 **Interpolation :** 
 permet de recaler des données à un pas de temps régulier, en effectuant une interpolation linéaire. En choisissant la fonction « défaut », les images seront ramenées à un intervalle de temps correspondant à la résolution temporelle indiquée dans la partie informations sur les données (16 par exemple pour MOD13Q1). En choisissant autres, l'intervalle de temps sera égal à la nouvelle valeur qui sera choisie et cette valeur doit être un diviseur de la résolution temporelle indiquée. Ce traitement se base sur une série temporelle de DOY ou Day Of Year pour réaliser l’interpolation linéaire.
@@ -145,13 +145,11 @@ Comme son nom l'indique, cette option permet de lisser les données par le filtr
 
 La troisième et dernière partie, correspond tout simplement aux paramètres des filtres. A modifier en fonction de vos données. Par défaut, vous avez des valeurs conseillées dans la littérature pour filtrer le NDVI. 
 
-#V Métrique phénologique (Phenologydetection)
+#V. Métrique phénologique (Phenologydetection)
 	
 Comme pour l’interface de prétraitement, l’interface de calcul de métrique phénologique (phenologydetection) se subdivise en trois parties. Une première partie qui correspond aux données en entrée/sortie, une deuxième qui correspond aux informations sur les données en entrée/sortie et une dernière qui correspond à la méthode de détection.
 
-## 1. Entrée/ sortie 
-
-
+## 1. Entrée/Sortie
  
 **Entrée :** répertoire contenant les images du NDVI. Pour les conditions et contraintes voir le chapitre III.
 
@@ -167,29 +165,44 @@ Voir le chapitre IV.
 
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/pheno2.PNG)
 
-L’extraction des métriques phénologiques fournit entre autre le start of season (SOS), end of season (EOS), le Top of season (TOS), les cumuls du NDVI avant et après la date de floraison (correspondant environ au TOS) ainsi que sur l’ensemble du cycle (entre SOS et EOS)  et les anomalies associées pour chaque pixel de l’image pour toute l’année. Trois méthodes d'estimation de métriques phénologiques ont été implémentées en s’appuyant sur la littérature (1 avec un seuil absolu, 1 avec un seuil relatif et 1 utilisant la dérivée seconde (automatic)). Pour les deux méthodes de seuillage, des seuils par défaut sont fournis. Ces seuils peuvent être changés par l’utilisateur en choisissant l’option seuils personnalisés. La méthode avec seuil absolue étant moins généralisable les seuils doivent être modifiés  être modifié en fonction de la zone. Les seuils par défaut fixés pour la méthode à seuil relatif correspondent à ceux utilisés par la FAO pour la détection de métriques phénologiques .
-Les valeurs par défaut : 
+A partir de la littérature trois méthodes d'estimation de métriques phénologiques ont été implémentées (1 avec un seuil absolu, 1 avec un seuil relatif et 1 utilisant la dérivée seconde (automatic)).
 
-NDVI absolute Threshold:  SOS =0.45 et EOS=0.6. Ces seuils sont appliqués directement sur le NDVI. 
+1.	**Méthode à seuil relatif (NDVI relatif Threshold) :**  elle consiste à ramener les valeurs du NDVI entre 0 (valeur minimale du NDVI) et 1 (valeur maximale du NDVI) et ensuite d'utiliser des seuils pour identifier le SOS et le EOS. Le succès de cette méthode vient du fait que le ratio joue le rôle d’indicateur de croissance. Par exemple on sait que peu importe la zone d’étude un ratio de 0.25 correspond à un quart de la croissance et que 0 correspond à la valeur minimale du NDVI de l’année et 1 la valeur maximale de croissance de la végétation (NDVI maximal). 
 
-NDVI relative hreshold∶ SOS=0.25 et EOS=0.75. Ce seuil est appliqué à l’amplitude du NDVI dans la phase de croissance et décroissance.
+2.	**Méthode à seuil absolue (NDVI absoluteThreshold) :** Le seuil est appliqué directement aux valeurs de NDVI. Méthode moins efficace que la première car les valeurs minimales et maximale du NDVI changent beaucoup d’une zone à une autre. Par exemple dans certaine zone un seuil de 0.4 sur le NDVI peut correspondre à un début de saison tant dis que dans certaines zones la valeur maximale ne dépasse pas 0.5 quel que soit la saison. Cette méthode a été mise en place pour des personnes qui ont suffisamment d’information sur le NDVI de leurs zones.
 
-Peu importe la méthode choisie en sortie on obtient:
+3.	**Automatique (Automatic) :** La méthode appelée automatique est celle qui n’a besoin d’aucun seuil car ce n’est pas toujours évident de trouver le bon seuil pour la détection de métrique phénologique. Cette méthode utilise les points d’inflexions de la dérivée seconde pour détecter le début et la fin de saison. Le SOS et EOS détectés par cette méthode correspondent aux dates de début de la phase de maturation et de début de la sénescence (Rodrigues et al. 2013).
 
-Pour chaque année une image de 11 bandes :
-_SOS, EOS, LOS, cumul du NDVI sur toute la saison,cumul du NDVI du début de saison au max de la saison cumul du NDVI du max à la fin de la saison, TOS (top of season) , valeur minimale du NDVI sur l’année,valeur maximale du NDVI sur l’année, la pente _entre date de début et max, la pente entre date de max et fin.
+Pour les deux méthodes de seuillage on a des seuils par défaut. Ces seuils peuvent être changés par l’utilisateur en choisissant l’option seuils personnalisés. La méthode avec un seuil absolue étant moins généralisable il doit être modifié en fonction de la zone. Les seuils par défaut fixés pour la méthode à seuil relatif correspondent à ceux suggérés par (Van Hoolst et al. 2016).
 
-* 3 images de cumul avec un nombre de bandes égale à la durée(au nombre d’années) de la série: 1 sur l’ensemble de la saison, 1 sur la phase de croissance/végétative, 1 sur la phase productive,
+Les valeurs par défaut :
+
+*  	NDVI absolute Threshold: SOS =0.45 et EOS=0.6.  
+*  	NDVI relative Threshold∶ SOS=0.25 et EOS=0.75. 
+
+Peu importe la méthode choisie en sortie on obtient 31 images. 
+
+*  	Pour chaque année une image de 11 bandes : SOS, EOS, LOS (length of season), cumul du NDVI sur toute la saison, cumul du NDVI entre le SOS et le TOS, cumul du NDVI entre TOS et EOS, TOS (top of season), valeur minimale du NDVI sur l’année, valeur maximale du NDVI sur l’année, la pente entre le SOS et le TOS, la pente entre TOS et EOS.
+
+*  	3 images de cumul avec un nombre de bandes égale à la durée de la série: 1 sur l’ensemble de la saison, 1 sur la phase de croissance, 1 sur la phase de production,
+*  	4 images de métriques (SOS, EOS, TOS, LOS) avec un nombre de bande égale à la durée de la série
+*  	6 images d’anomalies. Qui correspondent aux anomalies des 3 images de métriques (SOS, LOS, EOS) et les 3 images de cumul.
+* 	2 images : 1 pour la moyenne de SOS et 1 pour la moyenne du EOS sur l’ensemble de la série.
+
+L’intérêt de calculer les anomalies est qu’on a la possibilité avec ces images de comparer les métriques d’une année par rapport à la normale  et ainsi identifier les années critiques ou celles qui sont meilleurs  sur une période donnée. Les cumuls quant à eux  ils permettent de déterminer la quantité de biomasse qui a été produite entre les différentes phases phénologiques.
  
-* 4 images de métriques (SOS,EOS,TOS,LOS) avec un nombre de bande égale à la durée (au nombre d’années) de la série
+L’anomalie s’interprète comme suit :
 
-* 7 images d’anomalies correspondantes. Qui correspondent aux anomalies des 4 images de métriques et les 3 images de cumul.
+*  	Anomalie =  0 : signifie qu’on est exactement à la normale de la période donnée
+*  	Anomalie >  0 : signifie qu’on est au-dessus de la normale de la période donnée
+*  	Anomalie < 0 : signifie qu’on est en dessous de la normale de la période donnée
 
-#VI. Calcul d’indicateurs de condition de développement de la végétation (Vegetativedrought indices)
+
+#VI. Calcul d’indicateurs de condition de développement de la végétation (Vegetative drought indices)
 
 Comme pour les deux interfaces précédentes on dispose de trois grandes parties : données entrée/sortie, une deuxième qui correspond à l’information sur les données en entrée/sortie et une dernière qui correspond aux options et aux différents types d’indicateurs que l'on pourra calculer.
 
-## 1. Entrée/ sortie
+## 1. Entrée/Sortie
   
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices1.png)
 
@@ -223,16 +236,36 @@ L’interface est la même que celle du chapitre V. Voir le chapitre IV pour plu
 ![](https://github.com/Xdarii/VERSAO_VegaMonitor/blob/master/image/indices3.png)
 
 Quatre indicateurs peuvent être calculés:
-* CWSI (Crop, Water, Stress, Index) : Permet de calculer la variation dynamique spatiale de la température (normalisation spatiale de la température). 
+* **CWSI (Crop, Water, Stress, Index) :**
+Il permet de quantifier le stress en eau du couvert végétal sous l’effet de la température. C’est un indicateur spatial.  Plus sa valeur est élevée plus le couvert est stressé. Ces valeurs sont comprises entre 0 (pas de stress) et 1 (très stressé). 
 
-* TCI (Temperature Condition Index): calcul le TCI ou (Temperature Condition Index). Le TCI nous permet d'avoir des informations sur l'évolution temporelle de la température (normalisation temporelle de la température).. 
+* **TCI (Temperature Condition Index):** Il permet d'avoir des informations sur l'évolution temporelle de la température. Ces valeurs sont comprises entre 0 (mauvaises condition climatique) et 1 (bonne condition) par rapport aux autres années.
 
-* VHI (Vegetation Health Index): Cet indicateur combine végétation (NDVI) et température pour fournir des informations sur l'état de santé de la végétation.
+  Par exemple pour une période donnée (2000-2015), calculer le TCI du mois de janvier 2015 revient à faire ressortir le comportement de la température de janvier 2015 par rapport aux 15 autres mois de janvier de la série.
 
-* TVDI (Temperature-Vegetation, Dryness, Index): Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations relatives à l'humidité du sol.
+* **VHI (Vegetation Health Index):** Cet indicateur combine végétation (NDVI) et température pour fournir des informations sur l'état de santé de la végétation. Il utilise le VCI (Vegetation Condition Index) et le TCI. Le VCI, à la différence du NDVI qui montre la dynamique saisonnière de la végétation, normalise la dynamique de la végétation entre 0 (très mauvais) et 1 (optimale) afin de refléter les changements relatifs à l’état de santé de la végétation.
 
-En choisissant l’option avec cumul (Integration over growing season) : en plus de calculer les indicateurs on obtient un cumul des indicateurs sur la phase végétative (SOS-TOS), productive (TOS-EOS) et sur l’ensemble de la saison (SOS-EOS), comme ce qui a été fait pour le NDVI au chapitre V.
+    VHI=αVCI+(1-α)TCI
 
-L’agrégation des données (spatial agrégation) permet de ramener les données du NDVI et ainsi que  les métriques phénologiques (SOS, EOS, TOS)  à la même résolution spatiale que les données de température si ce n’est pas déjà fait. Cette option n’a de sens que si les données de température ont une résolution plus faible que celle des données de température. Dans le cas contraire il faudra passer par la phase de prétraitement au chapitre V.
+  α correspond aux contributions relatives de VCI et de TCI dans le VHI. Dans notre cas α= 0.5 pour donner le même poids aux deux indices.
+
+  Une valeur de VHI faible (végétation en mauvaise santé) est associée à un VCI faible (niveau d’humidité faible) et TCI faible (un important stress de température). Dans (Bhuiyan 2004), le VHI est classé en quatre catégories. 
+
+    1.	VHI < 0.1: extrême sécheresse
+
+    2.	VHI<0.2 : grande sécheresse
+
+    3.	VHI<0.3 : sécheresse modérée
+
+    4.	VHI>0.4 : pas de sécheresse 
+ 
+
+* **TVDI (Temperature-Vegetation, Dryness, Index):** Comme pour le VHI, il combine informations de végétation (NDVI) et température pour fournir des informations relatives à l'humidité du sol.
+
+Les valeurs de TVDI sont comprises entre 0 (bonne humidité) et 1 (humidité faible).
+
+En choisissant l’option avec cumul (Integration over growing season) : en plus de calculer les indicateurs on obtient des images de valeurs moyennes des indicateurs sur la phase de croissance (SOS-TOS), de senescence (TOS-EOS) et sur l’ensemble de la saison (SOS-EOS).
+
+L’agrégation des données (spatial agrégation) permet de ramener les données du NDVI et ainsi que  les métriques phénologiques (SOS, EOS, TOS)  à la même résolution spatiale que les données de température si ce n’est pas déjà fait. Cette option n’a de sens que si les données de température ont une résolution plus faible que celle des données de température. Dans le cas contraire il faudra passer par la phase de prétraitement au chapitre IV.
 
 
